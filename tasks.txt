@@ -1,0 +1,4 @@
+sri,102,SHOPPING,Buy Notebook,HIGH,false
+sri,101,PERSONAL,sweep home,MEDIUM,false
+pratheep,12,STUDY,Read CSS sub,HIGH,false
+pratheep,11,PERSONAL,Update the Mobile,LOW,false
